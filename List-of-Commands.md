@@ -6,6 +6,8 @@
       - PUP  page up
       - PDW  page down
 * ### Memory
+      - CPA  copy A -> B
+      - CPB  copy B -> A
       - SWP  swap A & B
       - NEA  next A
       - PEA  prev A
@@ -20,11 +22,23 @@
 * ### I/O
       - OIA  out int A
       - OIB  out int B
-      - IIA  in int A
-      - IIB  in int B
+      - IIA  in  int A
+      - IIB  in  int B
       - OAA  out ascii A
       - OAB  out ascii B
-* ### Arithmetic Operations
+
+* ### Arithmetic Operations / Combination
+      - ADD
+      - ADA  add A & B save in A  (A + B) -> A
+      - ADB  add A & B save in B  (A + B) -> B
+      - AOA  add one A
+      - AOB  add one B
+      - SUB
+      - SBA  sub A & B save in A  (A - B) -> A
+      - SBB  sub A & B save in B  (A + B) -> B
+      - SOA  sub one A
+      - SOB  sub one B
+
 * ### Other
       - STP  stop
       - NOP  noop
