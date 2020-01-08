@@ -28,12 +28,12 @@
       - OAB  out ascii B
 
 * ### Arithmetic Operations / Combination
-      - ADD
+      - **ADD**
       - ADA  add A & B save in A  (A + B) -> A
       - ADB  add A & B save in B  (A + B) -> B
       - AOA  add one A
       - AOB  add one B
-      - SUB
+      - **SUB**
       - SBA  sub A & B save in A  (A - B) -> A
       - SBB  sub A & B save in B  (A + B) -> B
       - SOA  sub one A
