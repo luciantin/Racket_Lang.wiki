@@ -1,8 +1,8 @@
 
 # [Home](https://github.com/luciantin/Racket_Lang/wiki)
-* ## 1
+* ## 1 
     - ### [Language Model](https://github.com/luciantin/Racket_Lang/wiki/Language-Model)
     - ### [List of Commands](https://github.com/luciantin/Racket_Lang/wiki/List-of-Commands)
-* ## 2
-    - etts
-    - resrs
+* ## Examples
+    - ### [Add two numbers](https://github.com/luciantin/Racket_Lang/wiki/Language-Model)
+    - ### [Hello World](https://github.com/luciantin/Racket_Lang/wiki/Language-Model)
