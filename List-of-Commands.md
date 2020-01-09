@@ -8,13 +8,16 @@
 | PDW | page down |   | NEB | next B       |
 |     |           |   | PEB | prev B       |
 
+
+### IF False Skip Next Com
+
 | Com | Flow Control |   | Com | I/O         |
 |-----|--------------|---|-----|-------------|
-| CAZ | A == 0       |   | OIA | out int A   |
-| CBZ | B == 0       |   | OIB | out int B   |
-| CAL | A > B        |   | IIA | in  int A   |
-| CBL | B > A        |   | IIB | in  int B   |
-| CIE | A == B       |   | OAA | out ascii A |
+| CAZ | A == 0 ?       |   | OIA | out int A   |
+| CBZ | B == 0 ?      |   | OIB | out int B   |
+| CAL | A > B  ?      |   | IIA | in  int A   |
+| CBL | B > A  ?      |   | IIB | in  int B   |
+| CIE | A == B ?      |   | OAA | out ascii A |
 |     |              |   | OAB | out ascii B |
 
 
