@@ -1,50 +1,34 @@
-* ### Direction
-      - RUP  row up
-      - RDW  row down
-      - RLF  row left
-      - RRT  row right
-      - PUP  page up
-      - PDW  page down
-* ### Memory
-      - CPA  copy A -> B
-      - CPB  copy B -> A
-      - SWP  swap A & B
-      - NEA  next A
-      - PEA  prev A
-      - NEB  next B
-      - PEB  prev B
-* ### Control
-      - CAZ  A == 0
-      - CBZ  B == 0
-      - CAL  A > B
-      - CBL  B > A
-      - CIE  A == B
-* ### I/O
-      - OIA  out int A
-      - OIB  out int B
-      - IIA  in  int A
-      - IIB  in  int B
-      - OAA  out ascii A
-      - OAB  out ascii B
+| Com | Direction |   | Com | Memory       |
+|:---:|-----------|---|-----|--------------|
+| RUP | row up    |   | CPA | copy A -> B  |
+| RDW | row down  |   | CPB | copy B -> A  |
+| RLF | row left  |   | SWP | swap A <-> B |
+| RRT | row right |   | NEA | next A       |
+| PUP | page up   |   | PEA | prev A       |
+| PDW | page down |   | NEB | next B       |
+|     |           |   | PEB | prev B       |
 
-* ### Arithmetic Operations / Combination
-      - REA  reset A (A = 0)
-      - REB  reset B (B = 0)
-      - **ADD**
-      - ADA  add A & B save in A  (A + B) -> A
-      - ADB  add A & B save in B  (A + B) -> B
-      - AOA  add one A
-      - AOB  add one B
-      - **SUB**
-      - SBA  sub A & B save in A  (A - B) -> A
-      - SBB  sub A & B save in B  (A + B) -> B
-      - SOA  sub one A
-      - SOB  sub one B
-
-* ### Other
-      - STP  stop (kraj reda)
-      - STO  stop (stop programa)
-      - NOP  noop
+| Com | Flow Control |   | Com | I/O         |
+|-----|--------------|---|-----|-------------|
+| CAZ | A == 0       |   | OIA | out int A   |
+| CBZ | B == 0       |   | OIB | out int B   |
+| CAL | A > B        |   | IIA | in  int A   |
+| CBL | B > A        |   | IIB | in  int B   |
+| CIE | A == B       |   | OAA | out ascii A |
+|     |              |   | OAB | out ascii B |
 
 
+| Com | A | Combination  (x - reg) | B | Com |
+|-----|---|------------------------|---|-----|
+| REA |   |       reset to 0       |   | REB |
+| ADA |   |    A + B save in  X    |   | ADB |
+| AOA |   |      add one to X      |   | AOB |
+| SBA |   |     A - B save in X    |   | SBB |
+| SOA |   |     sub one from X     |   | SOB |
 
+| Com | Other     |
+|-----|-----------|
+| STP | row stop  |
+| STO | prog stop |
+| NOP | noop      |
+ 
