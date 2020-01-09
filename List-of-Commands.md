@@ -28,6 +28,8 @@
       - OAB  out ascii B
 
 * ### Arithmetic Operations / Combination
+      - REA  reset A (A = 0)
+      - REB  reset B (B = 0)
       - **ADD**
       - ADA  add A & B save in A  (A + B) -> A
       - ADB  add A & B save in B  (A + B) -> B
@@ -40,7 +42,8 @@
       - SOB  sub one B
 
 * ### Other
-      - STP  stop
+      - STP  stop (kraj reda)
+      - STO  stop (stop programa)
       - NOP  noop
 
 
