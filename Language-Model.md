@@ -2,18 +2,20 @@
 
 FMlang is a 3DOF programming language that only once imposes the direction of code execution.
 
-Program code should be written in multiple "pages" (although it is not necessary). An instruction pointer starts at page 0 on x = 0 y = 0 , the first command on the page that is declared as the start page, from there it moves from left to right by incrementing x by one until it reaches a stop command or a command that changes the direction of movement of the instruction pointer. The instruction pointer executes any command that it points to. 
+Program code should be written in multiple "pages" (although it is not necessary). 
 
-  
+An instruction pointer starts executing commands at page 0 on x = 0 y = 0 , the first command on the page that is declared as the start page, from there it moves from left to right by incrementing x by one until it reaches a stop command or a command that changes the direction of movement of the instruction pointer at which the instruction pointer changes the direction of code execution. 
 
+The instruction pointer executes any command that it points to and continues to the next one, it does this until it reaches a stop command. 
 
-
+ 
 The language consists of :
 - 6 commands for changing the direction of code execution
 - 7 commands for changing memory pointers (A & B)
 - 5 commands for controlling the flow of a program
 - 6 commands for I/O
 - 10 commands for changing the value of memory
+- 3 commands for page and row declaration
 - 3 _other_ commands (halting execution and no operation)
 
 
@@ -25,19 +27,25 @@ Program's memory consists of an "infinite" list in which every element is set to
 
 ## Flow control
 
-- Direction of the instruction pointer is controlled with 6 commands, the instruction has 
+- Movement direction of the instruction pointer is controlled with 6 commands, the instruction pointer moves in 3 coordinates, once a direction is set the instruction pointer will move in that direction until a new direction is set or a stop command is executed. 
 
 - To change the flow of a program without changing the execution direction a check command is used, all check commands won't execute the next command if the check is false and will continue with execution in the execution direction the instruction pointer was set to. If the check command is true then it won't skip the next command. 
 
+## Example of instruction execution
+
+### Program print integers from 10 to 0
+
 [[https://raw.githubusercontent.com/luciantin/Racket_Lang/master/slike/Tut1-wiki-slk/Png-out/1out.gif]]
 
+- 
+-
 
-- End of the loop  
-- (some commands are skipped and the program stops when it arrives on the STO command)
 
 [[https://raw.githubusercontent.com/luciantin/Racket_Lang/master/slike/Tut1-wiki-slk/Png-out/2out.gif]]
 
 
+- End of the loop  
+- (some commands are skipped and the program stops when it arrives on the STO command)
 
 
 
