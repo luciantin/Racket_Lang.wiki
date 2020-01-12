@@ -27,7 +27,7 @@ Program's memory consists of an "infinite" list in which every element is set to
 
 - Direction of the instruction pointer is controlled with 6 commands, the instruction has 
 
-- 
+- To change the flow of a program without changing the execution direction a check command is used, all check commands won't execute the next command if the check is false and will continue with execution in the execution direction the instruction pointer was set to. If the check command is true then it won't skip the next command. 
 
 [[https://raw.githubusercontent.com/luciantin/Racket_Lang/master/slike/Tut1-wiki-slk/Png-out/1out.gif]]
 
