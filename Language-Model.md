@@ -1,6 +1,6 @@
 ## Language design
 
-FMlang is a 3DOF programming language that only once imposes the direction of execution of program code.
+FMlang is a 3DOF programming language that only once imposes the direction of code execution.
 
 Program code should be written in multiple "pages" (although it is not necessary). An instruction pointer starts at page 0 on x = 0 y = 0 , the first command on the page that is declared as the start page, from there it moves from left to right by incrementing x by one until it reaches a stop command or a command that changes the direction of movement of the instruction pointer. The instruction pointer executes any command that it points to. 
 
