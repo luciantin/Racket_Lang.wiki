@@ -53,7 +53,7 @@ Program's memory consists of an "infinite" list in which every element is set to
 ## How it works in Racket
 
 
-
+![intrprtr](https://raw.githubusercontent.com/luciantin/Racket_Lang/master/slike/interpreter.png)
 
 
 
