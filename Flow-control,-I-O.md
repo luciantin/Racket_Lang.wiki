@@ -5,6 +5,7 @@
 - PUP popne se na sljedecu "stranicu"
 - RRT krene desno
 - OIA ispiše ..... sa A
+- STP program stane
 
 ;NOP no operation
 
