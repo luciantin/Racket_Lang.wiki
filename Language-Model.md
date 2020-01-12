@@ -33,7 +33,7 @@ Program's memory consists of an "infinite" list in which every element is set to
 
 ## Example of instruction execution
 
-### Program print integers from 10 to 0
+### Program prints integers from 10 to 0
 
 [[https://raw.githubusercontent.com/luciantin/Racket_Lang/master/slike/Tut1-wiki-slk/Png-out/1out.gif]]
 
