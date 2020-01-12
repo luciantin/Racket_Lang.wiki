@@ -35,3 +35,8 @@
 | STO | prog stop |
 | NOP | noop      |
  
+
+### Commands for declaration of pages
+ - STR - start page
+ - NEW - new page
+ - END - used to signal the end of program code
