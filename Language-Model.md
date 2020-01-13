@@ -60,4 +60,4 @@ Program's memory consists of an "infinite" list in which every element is set to
 
 
 
-When in the future [Elon Musk](https://youtu.be/lA77zsJ31nA?t=69) implant's electrodes in every persons brain the normal way of writing programs will have to change. 
+When in the future [Elon Musk](https://youtu.be/lA77zsJ31nA?t=241) implant's electrodes in every persons brain the normal way of writing programs will have to change. 
