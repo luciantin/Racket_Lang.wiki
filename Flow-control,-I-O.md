@@ -1,3 +1,5 @@
+TODO
+
 - IIA program pita za input u polje na poz A
 - OIA ispiše int iz polja sa poz A
 - RDW supusti se na red ispod
