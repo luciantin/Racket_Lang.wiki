@@ -1,13 +1,6 @@
-### Infinite Loop example :
-```
- STR       ; start page
- PUP STP   ; page up command
- NEW       ; second page
- PDW STP   ; page down command
-```
-***
 
 
+TODO
  
 - IIA program pita za input u polje na poz A
 - OIA ispiše int iz polja sa poz A
