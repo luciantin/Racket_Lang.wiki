@@ -43,9 +43,7 @@ Program's memory consists of an "infinite" list in which every element is set to
 
 - Each time IP gets to the check command it skips the next command (page up [PUP]), outputs the value at A as an integer [OIA], subtracts one from A, drops to the row underneath, travels to the left and then it is sent up a row and to the right where it checks again ....
 
-- This is a basic loop on a single page, because the IP keeps its direction a multi-page loop can be made. 
-
-- 
+- This is a basic loop on a single page, because the IP keeps its direction a multi-page loop can be made which instead of skipping the next instruction skips the next page.
 
 
 [[https://raw.githubusercontent.com/luciantin/Racket_Lang/master/slike/Tut1-wiki-slk/Png-out/2out.gif]]
