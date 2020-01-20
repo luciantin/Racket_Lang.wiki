@@ -41,9 +41,9 @@ Program's memory consists of an "infinite" list in which every element is set to
 
 - After filling the elem at which A points to, the IP is sent up a page where it reaches a check command [CAZ]
 
-- Each time IP gets to the check command it skips the next command (page up [PUP]), outputs the value at A as an integer [OIA], subtracts one from A, drops to the row underneath, travels to the left and then it is sent up a row and to the right where it checks again ....
+- Each time IP gets to the check command it skips the next command (page up [PUP]), outputs the value at A as an integer [OIA], subtracts one from A [SOA], drops to the row underneath [RDW], travels to the left [RLF] and then it is sent up a row [RUP] and to the right [RRT] where it checks again ....
 
-- This is a basic loop on a single page, because the IP keeps its direction a multi-page loop can be made which instead of skipping the next instruction skips the next page.
+- This is a basic loop on a single page; because the IP keeps its direction a multi-page loop can be made which instead of skipping the next instruction skips the next page.
 
 
 [[https://raw.githubusercontent.com/luciantin/Racket_Lang/master/slike/Tut1-wiki-slk/Png-out/2out.gif]]
@@ -60,9 +60,11 @@ Program's memory consists of an "infinite" list in which every element is set to
 
 ![intrprtr](https://raw.githubusercontent.com/luciantin/Racket_Lang/master/slike/interpreter.png)
 
+- Program code gets converted into a list, the list and the _start page number_ are put into a Racket Module with the language interpreter and the program memory list, at the end of the module is a function call for the interpreter which starts executing code from position 0 0 0.
 
 
 
+***
 
 
 When in the future [Elon Musk](https://youtu.be/lA77zsJ31nA?t=241) implant's electrodes in every persons brain the normal way of writing programs will have to change. 
