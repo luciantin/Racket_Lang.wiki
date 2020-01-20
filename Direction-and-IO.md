@@ -1,6 +1,4 @@
-
-
-TODO
+### Input a number on the _start page_ and output it on the 1st page
  
 - IIA program pita za input u polje na poz A
 - OIA ispiše int iz polja sa poz A
