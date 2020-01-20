@@ -37,14 +37,21 @@ Program's memory consists of an "infinite" list in which every element is set to
 
 [[https://raw.githubusercontent.com/luciantin/Racket_Lang/master/slike/Tut1-wiki-slk/Png-out/1out.gif]]
 
+- At the start of the program the instruction pointer is lowered by one page where it adds 1 to A ten times
+
+- After filling the elem at which A points to, the IP is sent up a page where it reaches a check command [CAZ]
+
+- Each time IP gets to the check command it skips the next command (page up [PUP]), outputs the value at A as an integer [OIA], subtracts one from A, drops to the row underneath, travels to the left and then it is sent up a row and to the right where it checks again ....
+
+- This is a basic loop on a single page, because the IP keeps its direction a multi-page loop can be made. 
+
 - 
--
 
 
 [[https://raw.githubusercontent.com/luciantin/Racket_Lang/master/slike/Tut1-wiki-slk/Png-out/2out.gif]]
 
 
-- End of the loop  
+- End of the loop when memory at A reaches 0
 - (some commands are skipped and the program stops when it arrives on the STO command)
 
 
