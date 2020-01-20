@@ -6,7 +6,6 @@
 * ## Examples
     - ### [Direction and I/O](https://github.com/luciantin/Racket_Lang/wiki/Flow-control,-I-O)
     - ### [Add two numbers](https://github.com/luciantin/Racket_Lang/wiki/Example---Add-Two-Numbers)
-    - ### [Hello World](https://github.com/luciantin/Racket_Lang/wiki/Example---Hello-World)
 * ## Other
     - ### [Improvements](https://github.com/luciantin/Racket_Lang/wiki/Possible-Improvements)
 
