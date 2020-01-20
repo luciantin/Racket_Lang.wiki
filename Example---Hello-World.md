@@ -1,1 +1,1 @@
-TODO
+kod je duuuuuuuuuuug
