@@ -5,7 +5,7 @@
     - ### [List of Commands](https://github.com/luciantin/Racket_Lang/wiki/List-of-Commands)
 * ## Examples
     - ### [Direction and I/O](https://github.com/luciantin/Racket_Lang/wiki/Direction-and-IO)
-    - ### [Add two numbers](https://github.com/luciantin/Racket_Lang/wiki/Example---Add-Two-Numbers)
+    - ### [Multiply Two Numbers](https://github.com/luciantin/Racket_Lang/wiki/Multiply-Two-Numbers)
 * ## Other
-    - ### [Improvements](https://github.com/luciantin/Racket_Lang/wiki/Possible-Improvements)
+    - ### [Possible Improvements](https://github.com/luciantin/Racket_Lang/wiki/Possible-Improvements)
 
