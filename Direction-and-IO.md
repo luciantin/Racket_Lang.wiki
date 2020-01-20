@@ -3,7 +3,7 @@
 
 - IIA   Program asks for integer input and saves it into memory at A
 - OIA   Program outputs value at A
-- RDW   Sets direction of IP, move right  (row) 
+- RDW   Sets direction of IP, move down  (row) 
 - RLF   Sets direction of IP, move left  (row)
 - PUP   Sets direction of IP, move up    (page) 
 - RRT   Sets direction of IP, move right (row)
