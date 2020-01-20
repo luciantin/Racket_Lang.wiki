@@ -19,17 +19,23 @@ The language consists of :
 - 3 _other_ commands (halting execution and no operation)
 
 
+***
+
 ## Memory
 
 Program's memory consists of an "infinite" list in which every element is set to 0, the values of the list are accessed through two pointers, A and B. At the start of the program A and B point to the middle of the list, to the same element of the list.  
 
 ![slk](https://raw.githubusercontent.com/luciantin/Racket_Lang/master/slike/mem1.png)
 
+***
+
 ## Flow control
 
 - Movement direction of the instruction pointer is controlled with 6 commands, the instruction pointer moves in 3 coordinates, once a direction is set the instruction pointer will move in that direction until a new direction is set or a stop command is executed. 
 
 - To change the flow of a program without changing the execution direction a check command is used, all check commands won't execute the next command if the check is false and will continue with execution in the execution direction the instruction pointer was set to. If the check command is true then it won't skip the next command. 
+
+***
 
 ## Example of instruction execution
 
@@ -54,6 +60,8 @@ Program's memory consists of an "infinite" list in which every element is set to
 
 
 
+
+***
 
 ## How it works in Racket
 
