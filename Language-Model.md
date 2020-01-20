@@ -74,5 +74,13 @@ Program's memory consists of an "infinite" list in which every element is set to
 
 ***
 
+### Infinite Loop example :
+```
+ STR       ; start page
+ PUP STP   ; page up command
+ NEW       ; second page
+ PDW STP   ; page down command
+```
+***
 
 When in the future [Elon Musk](https://youtu.be/lA77zsJ31nA?t=241) implant's electrodes in every persons brain the normal way of writing programs will have to change. 
